@@ -18,7 +18,7 @@ A symptom-checker chatbot. Three ML models vote on the most likely disease, and 
 
 ## About
 
-You type symptoms into a chat. The backend encodes them as a binary symptom vector and runs three scikit-learn classifiers: Random Forest, Gaussian Naive Bayes and SVM. The final prediction is the majority vote. Gemini then writes a short, casual message about the predicted condition. The chat shows details about the disease and a list of hospitals in Dehradun.
+You type symptoms into a chat. The backend encodes them as a binary symptom vector and runs three scikit-learn classifiers: Random Forest, Gaussian Naive Bayes and Support Vector Machine. The final prediction is the majority vote. Gemini then writes a short, casual message about the predicted condition. The chat shows details about the disease and a list of hospitals in Dehradun.
 
 The repo also holds the Jupyter notebooks and datasets used to train the models.
 
